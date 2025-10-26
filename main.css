@@ -1,0 +1,287 @@
+*{
+  margin: 0;  
+  padding: 0;
+  box-sizing: border-box;
+}
+
+con
+.vv{
+
+    width: 661px;
+height: 701px;
+/* display: block; */
+
+
+}
+.v{
+    font-family: Poppins;
+font-weight: 600;
+font-size: 18px;
+line-height: 22.4px;
+letter-spacing: 16%;
+color: #EB0029;
+width: 178px;
+height: 23px;
+margin-top: 200px;
+margin-bottom: 50px;
+/* margin-left: 100px; */
+
+}
+.container{
+    width: 100%;
+    height: auto;
+ 
+    display: flex;
+
+    align-items: center;
+
+}
+.h1{
+    width: 532px;
+height: 141px;
+/* font-family: Rubik;
+font-weight: 700;
+font-size: 45px;
+line-height: 60px; */
+
+
+
+
+}
+.p1{
+    width: 505px;
+height: 128px;
+font-family: Poppins;
+font-weight: 500;
+font-size: 20px;
+line-height: 30px;
+letter-spacing: 0%;
+
+}
+.km{
+    width: 64px;
+height: 64px;
+
+
+}
+.w{
+width: 158px;
+height: 30px;
+
+}
+
+
+.card {
+  border-radius: 12px;
+
+  border: none !important;
+  box-shadow: none !important;
+
+
+  ;
+}
+
+img {
+  object-fit: cover;
+}
+.d{
+
+border-radius: 30px;
+width: 1250px;
+height: 614px;
+position: relative;
+
+}
+.b{
+    width: 201px;
+height: 68px;
+justify-content: space-between;
+background-color:black;
+border: none;
+color: white;
+position: absolute;
+border-radius: 50px;
+bottom: -400px;
+left: 85px;
+top: 100px;
+
+
+}
+
+
+
+
+
+
+
+
+
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: #f9f9f9;
+  color: #333;
+}
+
+footer {
+  background: #fff;
+  padding: 60px 10%;
+  border-top: 1px solid #eee;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 40px;
+}
+
+/* Foodeli branding */
+.footer-brand {
+  max-width: 250px;
+}
+
+.logo {
+    width: 120px;
+    height: 60px;
+  background: #e63946;
+  color: #fff;
+  font-weight: 700;
+  padding: 10px;
+  width: 40px;
+  text-align: center;
+  line-height: 1.2;
+  font-size: 18px;
+  margin-bottom: 10px;
+  user-select: none;
+}
+
+.footer-brand h3 {
+  margin: 0 0 10px 0;
+  font-weight: 700;
+}
+
+.footer-brand p {
+  font-size: 14px;
+  color: #555;
+  line-height: 1.5;
+}
+
+/* Ijtimoiy tarmoqlar */
+.socials {
+  margin-top: 15px;
+}
+
+.socials a {
+  color: #e63946;
+  margin-right: 15px;
+  font-size: 18px;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.socials a:hover {
+  color: #b32a38;
+}
+
+/* Bo‘limlar */
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 60px;
+  flex-grow: 1;
+}
+
+.footer-links > div {
+  min-width: 140px;
+}
+
+.footer-links h4 {
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.footer-links a {
+  display: block;
+  color: #555;
+  font-size: 14px;
+  text-decoration: none;
+  margin-bottom: 8px;
+  transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+  color: #e63946;
+}
+
+/* Get in Touch bo‘limi */
+.get-in-touch p {
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 15px;
+  line-height: 1.4;
+}
+
+.email-box {
+  display: flex;
+  max-width: 240px;
+  border: 1px solid #ddd;
+  border-radius: 25px;
+  overflow: hidden;
+}
+
+.email-box input[type="email"] {
+  border: none;
+  padding: 8px 15px;
+  flex: 1;
+  font-size: 14px;
+  outline: none;
+}
+
+.email-box button {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 0 15px;
+  color: #e63946;
+  font-size: 18px;
+  transition: color 0.3s ease;
+  user-select: none;
+}
+
+.email-box button:hover {
+  color: #b32a38;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  footer {
+    padding: 40px 5%;
+  }
+
+  .footer-container {
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  .footer-links {
+    gap: 40px;
+  }
+}
+
+@media (max-width: 600px) {
+  .footer-links {
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  .footer-links > div {
+    min-width: auto;
+  }
+}
+.icons{
+    width: 24px;
+height: 24px;
+
+
+}
